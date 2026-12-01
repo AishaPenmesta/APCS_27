@@ -1,7 +1,7 @@
 package pkg;
 
 /**
- * Colors - print colored text in the terminal using ANSI escape codes.
+ * Colors - print colorex text in the terminal using ANSI escape codes.
  *
  * You can pass colors either as names or as the constants:
  *   Colors.println("Hello", "red");
