@@ -11,8 +11,12 @@ import java.util.Random;
 class starter {
 	public static void main(String args[]) {
 		// Your code goes below here
-		BaseClass test = new BaseClass();
-
+		Scanner sc = new Scanner(System.in);
+		System.out.println("Please enter a scentence: ");
+        String scentence = sc.nextLine();
+		for(int i = 0; i<scentence.length+1;i++){
+			scentence.substring(scentence.indexOf(0),scentence.indexOf("")+1)
+		}
 
 		
 	}
